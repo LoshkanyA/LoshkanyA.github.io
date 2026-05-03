@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Защита от фишинга — Фишинг: Справочник пользователя</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 (иконки) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Дополнительные стили -->
+    <link rel="stylesheet" type="text/css" href="styledef.css">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-shield-hal me-2"></i>Фишинг: Справочник
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="whisph.html">Что такое фишинг</a></li>
+                    <li class="nav-item"><a class="nav-link" href="types.html">Виды атак</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reco.html">Как распознать</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="def.html">Защита</a></li>
+                    <li class="nav-item"><a class="nav-link" href="test.html">Тест</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero-секция -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 fw-bold mb-3">Защита от фишинга</h1>
+                    <p class="lead fs-4">Комплексный подход: технические средства + ваша внимательность. Используйте все методы защиты.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Основной контент -->
+    <div class="container mb-5">
+
+        <!-- Вводная статистика -->
+        <div class="row mb-5">
+            <div class="col-md-4 mb-3">
+                <div class="bg-white p-3 rounded-4 shadow-sm text-center">
+                    <i class="fas fa-shield-alt fa-2x text-primary mb-2"></i>
+                    <h5>2FA снижает риск</h5>
+                    <p class="text-muted small">на <strong>99,9%</strong> компрометации аккаунтов</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="bg-white p-3 rounded-4 shadow-sm text-center">
+                    <i class="fas fa-brain fa-2x text-primary mb-2"></i>
+                    <h5>60% уязвимостей</h5>
+                    <p class="text-muted small">связаны с человеческим фактором</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="bg-white p-3 rounded-4 shadow-sm text-center">
+                    <i class="fas fa-chart-line fa-2x text-primary mb-2"></i>
+                    <h5>Регулярное обучение</h5>
+                    <p class="text-muted small">снижает риск атак на <strong>70%</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Технические средства защиты -->
+        <h2 class="h2 mb-4 text-center"><i class="fas fa-microchip me-2 text-primary"></i>Технические средства защиты</h2>
+        <div class="row g-4 mb-5">
+            
+            <!-- 1. Многофакторная аутентификация -->
+            <div class="col-md-6 col-lg-4">
+                <div class="protection-card card">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="icon-circle-small me-3">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3 class="h5 mb-0">Многофакторная аутентификация (MFA/2FA)</h3>
+                        </div>
+                        <p>Даже если злоумышленник украл ваш пароль, он не сможет войти в аккаунт без второго фактора. Это самый эффективный способ защиты.</p>
+                        <div class="mt-2">
+                            <span class="badge bg-primary badge-protection">Обязательно включить</span>
+                            <span class="badge bg-success badge-protection">Бесплатно</span>
+                        </div>
+                        <div class="example-box mt-3 p-2 bg-light rounded">
+                            <i class="fas fa-check-circle text-success me-2"></i>
+                            <strong>Как использовать:</strong> Включите 2FA в настройках Google, Apple, ВКонтакте, Госуслуг, банковских приложений.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Менеджеры паролей -->
+            <div class="col-md-6 col-lg-4">
+                <div class="protection-card card">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="icon-circle-small me-3">
+                                <i class="fas fa-key"></i>
+                            </div>
+                            <h3 class="h5 mb-0">Менеджеры паролей</h3>
+                        </div>
+                        <p>Программы для хранения и автоматического ввода паролей. Они не подставят пароль на поддельном сайте — это дополнительная защита от фишинга.</p>
+                        <div class="mt-2">
+                            <span class="badge bg-primary badge-protection">Рекомендуется</span>
+                        </div>
+                        <div class="example-box mt-2 p-2 bg-light rounded">
+                            <i class="fas fa-check-circle text-success me-2"></i>
+                            <strong>Популярные:</strong> Bitwarden (бесплатный), 1Password, Kaspersky Password Manager.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Антиспам-фильтры -->
+            <div class="col-md-6 col-lg-4">
+                <div class="protection-card card">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="icon-circle-small me-3">
+                                <i class="fas fa-filter"></i>
+                            </div>
+                            <h3 class="h5 mb-0">Антиспам-фильтры</h3>
+                        </div>
+                        <p>Большинство почтовых сервисов (Gmail, Яндекс.Почта, Mail.ru) автоматически фильтруют подозрительные письма и помещают их в папку «Спам».</p>
+                        <div class="mt-2">
+                            <span class="badge bg-secondary badge-protection">Встроено в почту</span>
+                        </div>
+                        <div class="example-box mt-2 p-2 bg-light rounded">
+                            <i class="fas fa-exclamation-triangle text-warning me-2"></i>
+                            <strong>Важно:</strong> Регулярно проверяйте папку «Спам» — иногда туда попадают важные письма.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Проверка ссылок -->
+            <div class="col-md-6 col-lg-4">
+                <div class="protection-card card">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="icon-circle-small me-3">
+                                <i class="fas fa-link"></i>
+                            </div>
+                            <h3 class="h5 mb-0">Проверка ссылок</h3>
+                        </div>
+                        <p>Перед переходом по ссылке наведите курсор (на ПК) или сделайте долгое нажатие (на смартфоне), чтобы увидеть реальный адрес.</p>
+                        <div class="mt-2">
+                            <span class="badge bg-primary badge-protection">Бесплатно</span>
+                        </div>
+                        <div class="example-box mt-2 p-2 bg-light rounded">
+                            <i class="fas fa-shield-alt text-primary me-2"></i>
+                            <strong>Сервисы проверки:</strong> VirusTotal, Kaspersky VirusDesk.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Обновление ПО -->
+            <div class="col-md-6 col-lg-4">
+                <div class="protection-card card">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="icon-circle-small me-3">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h3 class="h5 mb-0">Регулярное обновление ПО</h3>
+                        </div>
+                        <p>Обновления содержат исправления уязвимостей, которые могут использоваться мошенниками. Включите автоматические обновления.</p>
+                        <div class="mt-2">
+                            <span class="badge bg-danger badge-protection">Критически важно</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Антивирус -->
+            <div class="col-md-6 col-lg-4">
+                <div class="protection-card card">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="icon-circle-small me-3">
+                                <i class="fas fa-bug"></i>
+                            </div>
+                            <h3 class="h5 mb-0">Антивирусная защита</h3>
+                        </div>
+                        <p>Современные антивирусы содержат модули защиты от фишинга, которые блокируют переход на подозрительные сайты.</p>
+                        <div class="mt-2">
+                            <span class="badge bg-primary badge-protection">Рекомендуется</span>
+                        </div>
+                        <div class="example-box mt-2 p-2 bg-light rounded">
+                            <i class="fas fa-check-circle text-success me-2"></i>
+                            <strong>Популярные:</strong> Kaspersky, Dr.Web, ESET NOD32, Windows Defender (встроен в Windows 10/11).
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Организационные меры (правила поведения) -->
+        <h2 class="h2 mb-4 text-center"><i class="fas fa-users me-2 text-primary"></i>Правила безопасного поведения</h2>
+        
+        <div class="rule-card">
+            <div class="d-flex align-items-start">
+                <div class="step-number me-3">1</div>
+                <div>
+                    <h4 class="h5 mb-2">Не верь слепо — проверяй отправителя</h4>
+                    <p class="mb-0 text-muted">Всегда смотрите на полный адрес электронной почты, а не только на имя отправителя. Мошенники легко подделывают имена, но не домены.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="rule-card">
+            <div class="d-flex align-items-start">
+                <div class="step-number me-3">2</div>
+                <div>
+                    <h4 class="h5 mb-2">Не переходи по ссылкам из писем и SMS</h4>
+                    <p class="mb-0 text-muted">Вместо этого введите адрес сайта вручную в браузере или используйте официальное приложение. Это единственный способ быть уверенным, что вы попали на настоящий сайт.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="rule-card">
+            <div class="d-flex align-items-start">
+                <div class="step-number me-3">3</div>
+                <div>
+                    <h4 class="h5 mb-2">Проверяй через звонок</h4>
+                    <p class="mb-0 text-muted">Если письмо от «руководителя» или «банка» с просьбой перевести деньги или сообщить данные — перезвоните по официальному номеру (тому, который знаете, а не из письма).</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="rule-card">
+            <div class="d-flex align-items-start">
+                <div class="step-number me-3">4</div>
+                <div>
+                    <h4 class="h5 mb-2">Сообщай о подозрительных письмах</h4>
+                    <p class="mb-0 text-muted">В компаниях — службе безопасности. Для частных пользователей: перешлите письмо на адрес <strong>report@antiphishing.ru</strong> или в антивирусную компанию.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="rule-card">
+            <div class="d-flex align-items-start">
+                <div class="step-number me-3">5</div>
+                <div>
+                    <h4 class="h5 mb-2">Никогда не передавай конфиденциальные данные</h4>
+                    <p class="mb-0 text-muted">Банки, госорганы, популярные сервисы НИКОГДА не запрашивают пароли, CVV-коды, PIN-коды или коды из SMS по телефону, email или в мессенджерах.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Блок с памяткой для скачивания -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="bg-white p-4 rounded-4 shadow-sm text-center">
+                    <i class="fas fa-download fa-3x text-success mb-3"></i>
+                    <h3 class="h4 mb-3">Скачайте краткую памятку</h3>
+                    <p class="mb-3">Короткая инструкция на одной странице. Распечатайте и повесьте на рабочем месте или сохраните в телефоне.</p>
+                    <a href="#" class="btn btn-success btn-lg px-4" id="downloadPdfBtn">
+                        <i class="fas fa-file-pdf me-2"></i>Скачать памятку (PDF)
+                    </a>
+                    <p class="text-muted small mt-3">*При клике откроется версия для печати, которую можно сохранить как PDF</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Чек-лист ежедневных действий -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="bg-primary bg-opacity-10 p-4 rounded-4">
+                    <h3 class="h4 mb-3 text-center"><i class="fas fa-clipboard-list me-2"></i>Чек-лист: ваши ежедневные привычки безопасности</h3>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-success me-3 fa-lg"></i>
+                                <span>✅ Включена двухфакторная аутентификация везде, где это возможно</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-success me-3 fa-lg"></i>
+                                <span>✅ Использую менеджер паролей</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-success me-3 fa-lg"></i>
+                                <span>✅ Проверяю ссылки перед переходом (наведение курсора)</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-success me-3 fa-lg"></i>
+                                <span>✅ Не перехожу по ссылкам из подозрительных писем/SMS</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-success me-3 fa-lg"></i>
+                                <span>✅ Обновляю программы и операционную систему</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="fas fa-check-circle text-success me-3 fa-lg"></i>
+                                <span>✅ Никогда не сообщаю пароли и коды по телефону</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Навигация к тесту -->
+        <div class="row mt-4">
+            <div class="col text-center">
+                <p class="lead">Проверьте, насколько хорошо вы усвоили материал!</p>
+                <a href="test.html" class="btn btn-lg btn-primary px-5">Пройти тест →</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Футер -->
+    <footer class="footer py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">© 2026 Фишинг: Справочник пользователя. Индивидуальный проект Коробова Семёна.</p>
+            <small>Все материалы носят ознакомительный характер и направлены на повышение цифровой грамотности.</small>
+        </div>
+    </footer>
+
+    <!-- Скрипт для сохранения памятки как PDF -->
+    <script>
+        document.getElementById('downloadPdfBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Создаём временное окно с содержимым памятки
+            const printWindow = window.open('', '_blank');
+            printWindow.document.write(`
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>Памятка по защите от фишинга</title>
+                    <meta charset="UTF-8">
+                    <style>
+                        body {
+                            font-family: 'Segoe UI', Arial, sans-serif;
+                            max-width: 800px;
+                            margin: 0 auto;
+                            padding: 40px;
+                            line-height: 1.5;
+                        }
+                        h1 { color: #0b2b5c; text-align: center; }
+                        h2 { color: #123d7e; margin-top: 25px; }
+                        .rule { 
+                            background: #f0f7ff; 
+                            padding: 12px 20px; 
+                            margin: 15px 0; 
+                            border-left: 4px solid #0d6efd;
+                            border-radius: 8px;
+                        }
+                        .footer { text-align: center; margin-top: 40px; font-size: 12px; color: gray; }
+                        ul { padding-left: 20px; }
+                        li { margin: 8px 0; }
+                        .highlight { background: #fff3cd; padding: 15px; border-radius: 8px; margin: 20px 0; }
+                    </style>
+                </head>
+                <body>
+                    <h1>📋 Памятка по защите от фишинга</h1>
+                    <p style="text-align: center">Краткая инструкция для пользователей</p>
+                    
+                    <h2>🔐 5 главных правил</h2>
+                    <div class="rule"><strong>1. Не верь слепо</strong> — проверяй адрес отправителя. Совпадает ли домен с официальным?</div>
+                    <div class="rule"><strong>2. Не переходи по ссылкам</strong> — введи адрес сайта вручную в браузере.</div>
+                    <div class="rule"><strong>3. Проверяй через звонок</strong> — если письмо от «директора» с просьбой перевести деньги, перезвони ему по известному номеру.</div>
+                    <div class="rule"><strong>4. Сообщай о подозрительных письмах</strong> — в службу безопасности компании или на report@antiphishing.ru.</div>
+                    <div class="rule"><strong>5. Никогда не сообщай пароли и коды</strong> — банки и госорганы не запрашивают их по телефону/почте.</div>
+                    
+                    <h2>🛡️ Техническая защита</h2>
+                    <ul>
+                        <li>✅ Включи двухфакторную аутентификацию (2FA) везде, где можно</li>
+                        <li>✅ Используй менеджер паролей (Bitwarden, Kaspersky Password Manager)</li>
+                        <li>✅ Регулярно обновляй программы и операционную систему</li>
+                        <li>✅ Проверяй ссылки через VirusTotal или наведением курсора</li>
+                    </ul>
+                    
+                    <h2>⚠️ Признаки фишинга</h2>
+                    <ul>
+                        <li>❌ Подозрительный адрес отправителя (support@g00gle.com вместо google.com)</li>
+                        <li>❌ Угрозы и срочность («Ваш аккаунт будет заблокирован через 24 часа»)</li>
+                        <li>❌ Орфографические ошибки и странные формулировки</li>
+                        <li>❌ Запрос конфиденциальных данных (пароля, CVV, кода из SMS)</li>
+                        <li>❌ Ссылка ведёт не туда, куда обещает</li>
+                    </ul>
+                    
+                    <div class="highlight">
+                        <strong>❗ Запомните:</strong> 60% кибератак используют человеческий фактор. Ваша внимательность — главная защита!
+                    </div>
+                    
+                    <div class="footer">
+                        <p>Фишинг: Справочник пользователя — ваш гид по кибербезопасности</p>
+                        <p>© 2026</p>
+                    </div>
+                </body>
+                </html>
+            `);
+            printWindow.document.close();
+            printWindow.print();
+        });
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

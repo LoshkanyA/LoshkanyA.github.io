@@ -1,0 +1,125 @@
+body {
+    font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+    background-color: #f8fafc;
+}
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+.hero-section {
+    background: linear-gradient(135deg, #0b2b5c 0%, #123d7e 100%);
+    color: white;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+}
+.quiz-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+.question-header {
+    background-color: #f0f5ff;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #e0e8f0;
+}
+.question-body {
+    padding: 1.5rem;
+}
+.option-item {
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.75rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 1px solid #e9ecef;
+}
+.option-item:hover {
+    background-color: #e9ecef;
+    transform: translateX(5px);
+}
+.option-item.selected {
+    background-color: #cfe2ff;
+    border-color: #0d6efd;
+}
+.option-item.correct-answer {
+    background-color: #d1e7dd;
+    border-color: #198754;
+}
+.option-item.wrong-answer {
+    background-color: #f8d7da;
+    border-color: #dc3545;
+}
+.result-card {
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+}
+.footer {
+    background-color: #1a2639;
+    color: #adb5bd;
+}
+.progress-bar-custom {
+    height: 8px;
+    background-color: #e9ecef;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #0d6efd, #0a58ca);
+    width: 0%;
+    transition: width 0.3s;
+}
+.match-item {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    align-items: center;
+}
+.match-left {
+    flex: 1;
+    background-color: #f8f9fa;
+    padding: 0.75rem;
+    border-radius: 12px;
+    border: 1px solid #e9ecef;
+}
+.match-right select {
+    width: 200px;
+    padding: 0.75rem;
+    border-radius: 12px;
+    border: 1px solid #ced4da;
+    background-color: white;
+}
+.btn-check-answer {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+.btn-check-answer:hover {
+    background-color: #0b5ed7;
+    transform: scale(1.02);
+}
+.btn-reset {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+}
+.btn-reset:hover {
+    background-color: #5c636a;
+}
+@media (max-width: 768px) {
+    .match-right select {
+        width: 150px;
+    }
+}

@@ -1,0 +1,57 @@
+body {
+    font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+    background-color: #f8fafc;
+}
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+.hero-section {
+    background: linear-gradient(135deg, #0b2b5c 0%, #123d7e 100%);
+    color: white;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+}
+.timeline-item {
+    border-left: 4px solid #dc3545;
+    padding-left: 1.5rem;
+    margin-bottom: 2rem;
+    position: relative;
+}
+.timeline-item:before {
+    content: '';
+    width: 16px;
+    height: 16px;
+    background: #dc3545;
+    border-radius: 50%;
+    position: absolute;
+    left: -10px;
+    top: 5px;
+}
+.stat-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+    height: 100%;
+}
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    background-color: #e6f0ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    color: #0d6efd;
+    font-size: 2rem;
+}
+.footer {
+    background-color: #1a2639;
+    color: #adb5bd;
+}

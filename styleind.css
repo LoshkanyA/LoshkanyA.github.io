@@ -1,0 +1,83 @@
+body {
+    font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+    background-color: #f8fafc;
+}
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+.hero-section {
+    background: linear-gradient(135deg, #0b2b5c 0%, #123d7e 100%);
+    color: white;
+    padding: 4rem 0;
+    margin-bottom: 3rem;
+}
+.feature-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+    background: white;
+    padding: 2rem 1.5rem;
+    text-align: center;
+}
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 35px rgba(0, 20, 80, 0.15);
+}
+.icon-circle-large {
+    width: 90px;
+    height: 90px;
+    background-color: #e6f0ff;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    color: #0d6efd;
+    font-size: 2.5rem;
+    transition: 0.2s;
+}
+.feature-card:hover .icon-circle-large {
+    background-color: #0d6efd;
+    color: white;
+}
+.stat-card {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    border: 1px solid rgba(0,0,0,0.03);
+    height: 100%;
+}
+.cta-section {
+    background: #0b2b5c;
+    color: white;
+    border-radius: 30px;
+    padding: 3rem;
+    margin: 3rem 0;
+}
+.footer {
+    background-color: #1a2639;
+    color: #adb5bd;
+}
+.btn-outline-light:hover {
+    background: white;
+    color: #0b2b5c;
+}
+.section-title {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 2rem;
+}
+.section-title:after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #0d6efd;
+    margin: 0.5rem auto 0;
+    border-radius: 2px;
+}

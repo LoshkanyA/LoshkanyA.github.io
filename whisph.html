@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Что такое фишинг? — Фишинг: Справочник пользователя</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 (для иконок) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="stylewh.css">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-shield-hal me-2"></i>Фишинг: Справочник
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="whisit.html">Что такое фишинг</a></li>
+                    <li class="nav-item"><a class="nav-link" href="types.html">Виды атак</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reco.html">Как распознать</a></li>
+                    <li class="nav-item"><a class="nav-link" href="def.html">Защита</a></li>
+                    <li class="nav-item"><a class="nav-link" href="test.html">Тест</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero-секция страницы -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 fw-bold mb-3">Что такое фишинг?</h1>
+                    <p class="lead fs-4">Это не просто «рыбалка», а самая массовая ловушка в интернете. Разберёмся, как она работает и почему до сих пор приносит улов злоумышленникам.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Основной контент -->
+    <div class="container mb-5">
+
+        <!-- Определение -->
+        <div class="row mb-5">
+            <div class="col-lg-10 mx-auto">
+                <div class="bg-white p-5 rounded-4 shadow-sm">
+                    <h2 class="h2 mb-4">Определение</h2>
+                    <p class="fs-5"><span class="fw-bold text-primary">Фишинг</span> (от англ. <em>fishing</em> — рыбная ловля) — вид интернет-мошенничества, целью которого является выуживание конфиденциальных данных пользователей: логинов, паролей, номеров банковских карт, паспортных данных.</p>
+                    <p class="fs-5">Злоумышленники создают поддельные копии популярных сайтов или рассылают письма от имени банков, соцсетей, госорганов, чтобы жертва добровольно передала свои данные. Это атака не на компьютер, а на <span class="fw-bold">человека</span>.</p>
+                    <div class="alert alert-warning mt-4">
+                        <i class="fas fa-lightbulb me-2"></i> <strong>Ключевая идея:</strong> Мошенники не взламывают защиту — они заставляют вас открыть дверь самим.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--История возникновения-->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="h2 mb-4 text-center">Как появился фишинг?</h2>
+                <div class="bg-white p-5 rounded-4 shadow-sm">
+                    <div class="timeline-item">
+                        <h4>1990-е годы — AOL</h4>
+                        <p>Первые упоминания термина. Мошенники подделывали письма от администрации America Online и выманивали пароли у пользователей.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>2000-е — банки и eBay/PayPal</h4>
+                        <p>Фишинг становится массовым. Подделываются страницы крупнейших платёжных систем и аукционов. Появляются первые антифишинговые фильтры.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>2010-е — социальные сети и облака</h4>
+                        <p>Целью становятся аккаунты Facebook, Google, Apple ID. Атаки становятся целевыми (spear-phishing).</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>2020+ — эра искусственного интеллекта</h4>
+                        <p>Злоумышленники используют нейросети для генерации идеальных текстов без ошибок, создают дипфейки голоса и видео.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Как это работает -->
+        <div class="row mb-5">
+            <div class="col-12 text-center mb-4">
+                <h2 class="h2">Как работает фишинг?</h2>
+                <p class="lead">Типичный сценарий атаки состоит из четырёх шагов</p>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-card bg-white p-4 text-center">
+                    <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+                    <h4>1. Подготовка</h4>
+                    <p class="text-muted">Создание поддельного письма или сайта-клона.</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-card bg-white p-4 text-center">
+                    <div class="icon-circle"><i class="fas fa-paper-plane"></i></div>
+                    <h4>2. Доставка</h4>
+                    <p class="text-muted">Рассылка по электронной почте, SMS или через мессенджеры.</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-card bg-white p-4 text-center">
+                    <div class="icon-circle"><i class="fas fa-mouse-pointer"></i></div>
+                    <h4>3. Взаимодействие</h4>
+                    <p class="text-muted">Жертва переходит по ссылке и вводит свои данные.</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="stat-card bg-white p-4 text-center">
+                    <div class="icon-circle"><i class="fas fa-bullseye"></i></div>
+                    <h4>4. Кража</h4>
+                    <p class="text-muted">Данные попадают к мошенникам, аккаунт взламывается.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- социальная инженерия -->
+        <div class="row mb-5">
+            <div class="col-lg-10 mx-auto">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-5">
+                        <h2 class="h2 mb-4">Почему люди попадаются?</h2>
+                        <p>Фишинг эксплуатирует базовые эмоции и особенности человеческой психики — это называется <strong>социальной инженерией</strong>.</p>
+                        <div class="row mt-4">
+                            <div class="col-md-6">
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item"><i class="fas fa-angry text-danger me-3"></i> <strong>Страх</strong> — «Ваш аккаунт заблокируют через 24 часа»</li>
+                                    <li class="list-group-item"><i class="fas fa-grin-tongue-wink text-warning me-3"></i> <strong>Жадность</strong> — «Вы выиграли приз! Перейдите по ссылке»</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item"><i class="fas fa-question-circle text-info me-3"></i> <strong>Любопытство</strong> — «Смотри, что я про тебя нашёл»</li>
+                                    <li class="list-group-item"><i class="fas fa-user-tie text-primary me-3"></i> <strong>Авторитет</strong> — Письмо якобы от директора / госорганов</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Статистика -->
+        <div class="row mb-5">
+            <div class="col-12 text-center mb-4">
+                <h2 class="h2">Фишинг в цифрах</h2>
+                <p>Данные международных отчётов по кибербезопасности</p>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="stat-card bg-white p-4 text-center">
+                    <h3 class="display-4 fw-bold text-primary">76%</h3>
+                    <p class="text-muted">фишинговых писем содержат полиморфные признаки, позволяющие обходить фильтры</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="stat-card bg-white p-4 text-center">
+                    <h3 class="display-4 fw-bold text-primary">129 000$</h3>
+                    <p class="text-muted">средний ущерб от компрометации деловой почты</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="stat-card bg-white p-4 text-center">
+                    <h3 class="display-4 fw-bold text-primary">41%</h3>
+                    <p class="text-muted">кибератак начинаются именно с фишинга</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Современные тенденции -->
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <div class="bg-white p-5 rounded-4 shadow-sm border-start border-danger border-4">
+                    <h2 class="h2 mb-3">⚠️ Новый уровень: фишинг с искусственным интеллектом</h2>
+                    <p>Раньше фишинговые письма можно было отличить по ошибкам и плохому переводу. Сегодня нейросети (ChatGPT и аналоги) пишут идеальные тексты, стилизованные под корпоративную переписку.</p>
+                    <p><strong>Дипфейки</strong> — технология подделки голоса и видео. Уже зафиксированы случаи, когда мошенники синтезировали голос руководителя и отдавали распоряжения подчинённым перевести средства.</p>
+                    <div class="mt-3">
+                        <a href="types.html" class="btn btn-outline-danger">Узнать о видах атак →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Подвал -->
+    <footer class="footer py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">© 2026 Фишинг: Справочник пользователя. Индивидуальный проект Коробова Семёна.</p>
+            <small>Все материалы носят ознакомительный характер и направлены на повышение цифровой грамотности.</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
